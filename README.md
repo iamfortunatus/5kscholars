@@ -2,7 +2,7 @@
 
 **Version 2.0.1** · Developed by Fortunatus | UfirstDEV Technologies · [ufirstdev.com](https://ufirstdev.com)
 
-A standalone classic WordPress theme for the **MA Talent 5K Scholars** program —
+A standalone classic WordPress theme for the **MA Talent 5K Scholars** program,
 "From scholarship to skillset to workplace." Includes a working scholarship
 application form, an in-built settings panel for editing every piece of
 content/colors/images without code, and a referral program with tracking.
